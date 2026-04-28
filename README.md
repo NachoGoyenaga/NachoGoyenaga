@@ -2,7 +2,7 @@
 
 </br>
 
-<h2>Tecnologías conocidas👨🏻‍💻</h2>
+<h2>Tecnologías conocidas</h2>
 <img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,react,js,java,py,mysql,azure,github" />
 
 <!--
