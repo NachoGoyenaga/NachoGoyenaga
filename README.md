@@ -23,8 +23,6 @@ Soy ingeniero en sistemas computacionales de Costa Rica. Desarrollo aplicaciones
   <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,tailwind,cloudflare" height="48" alt="JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS y Cloudflare">
 </p>
 
-- **Backend, datos y nube** — C#, .NET, Java, APIs REST, SQL Server, PostgreSQL, Supabase y Azure.
+- **Backend, datos y nube** — C#, C++, python, .NET, Java, APIs REST, SQL Server, MySQL PostgreSQL, Supabase y Azure.
 - **Web y móvil** — JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS y .NET MAUI.
 - **Publicación y automatización** — Sanity CMS, WordPress, Make.com, Cloudflare, Vercel y GitHub.
-
-También he trabajado con C++, Python y MySQL.
