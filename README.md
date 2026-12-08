@@ -1,14 +1,8 @@
-# Hola, soy Ignacio Goyenaga Castro 👋
+# Ignacio Goyenaga Castro
 
 Soy ingeniero en sistemas computacionales de Costa Rica. Desarrollo aplicaciones web y móviles, con foco en APIs con C# y .NET y en el diseño de bases de datos.
 
 **[Portafolio · goyenaga.dev](https://goyenaga.dev)** · [LinkedIn](https://www.linkedin.com/in/ignacio-goyenaga-a9616a22b/)
-
-<p align="center">
-  <a href="https://goyenaga.dev">
-    <img src="./banner-goyenaga-perfil.png" width="560" alt="Goyenaga.dev — portafolio de Ignacio Goyenaga Castro">
-  </a>
-</p>
 
 ## Proyectos destacados
 
@@ -21,10 +15,16 @@ Soy ingeniero en sistemas computacionales de Costa Rica. Desarrollo aplicaciones
 
 ## Tecnologías que uso
 
-![C#, .NET, PostgreSQL, Supabase, Azure, Cloudflare, JavaScript, TypeScript, React, Next.js, Astro y Tailwind CSS](https://skillicons.dev/icons?i=cs,dotnet,postgres,supabase,azure,cloudflare,js,ts,react,nextjs,astro,tailwind&perline=6)
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java" height="48" alt="C#, .NET y Java">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="Microsoft SQL Server">
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,azure" height="48" alt="PostgreSQL, Supabase y Azure">
+  <br>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,astro,tailwind,cloudflare" height="48" alt="JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS y Cloudflare">
+</p>
 
-- **Backend, datos y nube** — C#, .NET, APIs REST, SQL Server, PostgreSQL, Supabase y Azure.
+- **Backend, datos y nube** — C#, .NET, Java, APIs REST, SQL Server, PostgreSQL, Supabase y Azure.
 - **Web y móvil** — JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS y .NET MAUI.
 - **Publicación y automatización** — Sanity CMS, WordPress, Make.com, Cloudflare, Vercel y GitHub.
 
-También he trabajado con C++, Java, Python y MySQL.
+También he trabajado con C++, Python y MySQL.
