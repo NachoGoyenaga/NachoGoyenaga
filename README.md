@@ -1,14 +1,14 @@
-<p align="center">
-  <a href="https://goyenaga.dev">
-    <img src="./banner-goyenaga.jpg" width="620" alt="Goyenaga.dev — portafolio de Ignacio Goyenaga Castro">
-  </a>
-</p>
-
 # Hola, soy Ignacio Goyenaga Castro 👋
 
 Soy ingeniero en sistemas computacionales de Costa Rica. Desarrollo aplicaciones web y móviles, con foco en APIs con C# y .NET y en el diseño de bases de datos.
 
 **[Portafolio · goyenaga.dev](https://goyenaga.dev)** · [LinkedIn](https://www.linkedin.com/in/ignacio-goyenaga-a9616a22b/)
+
+<p align="center">
+  <a href="https://goyenaga.dev">
+    <img src="./banner-goyenaga-perfil.png" width="560" alt="Goyenaga.dev — portafolio de Ignacio Goyenaga Castro">
+  </a>
+</p>
 
 ## Proyectos destacados
 
